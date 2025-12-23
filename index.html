@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Contact list box -->
+
+    <div class="box1">
+        <div class="search">
+            <i class="fa-solid fa-magnifying-glass" id="icon1"></i>
+            <input type="text" id="search" placeholder="Search contacts">
+            <i class="fa-solid fa-microphone" id="icon2"></i>
+            <i class="fa-solid fa-ellipsis-vertical" id="dots"></i>
+        </div>
+
+        <!-- my profile div -->
+
+        <div class="location">
+            <select name="" id="choose">
+                <option value="">My Profile</option>
+                <option value="">SIM 1 (Airtel)</option>
+                <option value="">SIM 2 (Jio)</option>
+            </select>
+        </div>
+
+        <!-- last section -->
+
+        <div class="lists">
+            <div class="heading">
+            <p>My favourties</p>
+        </div>
+        <div class="contact-list" id="contactlist">
+
+        </div>
+        <button id="add" onclick="AddNow()"><i class="fa-solid fa-user-plus"></i></button>
+    </div>
+        </div>
+        
+        <!-- Form box -->
+
+    <div class="box2">
+        <div class="top">
+            <button id="back"><i class="fa-solid fa-arrow-left"></i></button>
+            <span>Create new contact</span>
+            <button id="save">save</button>
+        </div>
+
+        <!-- image box -->
+
+        <div class="image-box">
+            <input type="file" id="file">
+            <label for="file"><i class="fa-regular fa-user"></i></label>
+            <i class="fa-regular fa-camera" id="camera"></i>
+        </div>
+        
+         <div class="last-section">
+        <div class="phone">
+            <i class="fa-solid fa-sim-card"></i>
+            <div class="text">
+                <p>saving to</p>
+
+                <!-- Saving to section -->
+
+                <select name="sim" id="card">
+                    <option value="sim">SIM 1 (Airtel)</option>
+                    <option value="sim">SIM 2 (Jio)</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- form -->
+         
+        <div class="form">
+            <form action="">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" id="firstname" placeholder="Enter your First name" required><br>
+                <input type="text" id="lastname" placeholder="Last name"><br>
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" id="phonenumber" placeholder="Phone" required><br>
+                <select name="Mobile" id="mobile">
+                    <option value="Mobile">Mobile</option>
+                    <option value="LanLine">LanLine</option>
+                </select><br>
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" placeholder="Email" required><br>
+                <select name="home" id="home">
+                    <option value="Home">Home</option>
+                    <option value="Office">Office</option>
+                </select>
+            </form>
+        </div>
+        <h3>MORE FIELDS</h3>
+    </div>
+    </div>
+   
+
+
+    <script src="script.js"></script>
+</body>
+</html>
